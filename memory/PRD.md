@@ -48,6 +48,14 @@ User choices: single self-contained HTML file with on-device storage; kg default
 - Diagram fixes: proper incline, decline, incline fly and leg press figures; tools now match equipment (dumbbells/kettlebell/cable/none)
 - Finished workouts store only completed sets
 
+## Iteration 5 (2026-12-15)
+- Live PR detection: big congratulations popup with animated trophy + confetti; gold "PR" badge on the exercise card; PRs stored per set
+- Implement modes per exercise (dumbbell/kettlebell/cable/machine/band): "2 dumbbells / 2 cable stacks" (weight each, total shown, volume ×2), "Single arm/leg" (reps per side, volume ×2), "One weight"; smart defaults (dual-cable flys, crossovers, Y-raises etc.), preference remembered
+- Header logo follows accent colour
+- Theme: Auto (follows system) / Dark / Light; 6 dark + 5 light background palettes
+- New anatomical heat map (front/back, colour per muscle like reference image) + Recovery mode (Fatigued / Recovering / Ready with hours)
+- PR board screen, Save workout as plan day (in workout + summary), Body measurements (7 types, trend chart)
+
 ## Backlog
 - P1: PWA manifest + service worker for true install/offline from URL
 - P1: Supersets / drop sets, RPE logging, per-exercise notes
