@@ -22,6 +22,13 @@ User choices: single self-contained HTML file with on-device storage; kg default
 - Settings: dark/light, 8 accents + custom colour, kg/lb, rest adjustment, toggles, backup file/code, restore file/code, open in browser, download app file, erase data
 - History-based navigation: back button/gesture pops screens/sheets; double-back to exit at root
 
+## Iteration 2 (2026-12-13)
+- Rest timer fixed (no flicker: DOM built once, only text/progress update); shows "Next: exercise · set"
+- Animations: thick torso/limbs, joints, feet, neck, back arm/leg depth, faded end-pose ghost, dotted weight path, better barbell/dumbbell/kettlebell/cable handle; slower 3.2s cycle
+- Installable app: liftlog.webmanifest, sw.js (offline cache), PNG icons, Install button
+- Supersets (pair with next, no rest between), set types W/D (warm-up/drop), RPE per set feeding overload logic (easy → double jump, max effort → hold)
+- Weekly muscle map (front/back) on home + progress
+
 ## Backlog
 - P1: PWA manifest + service worker for true install/offline from URL
 - P1: Supersets / drop sets, RPE logging, per-exercise notes
