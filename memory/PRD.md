@@ -29,6 +29,14 @@ User choices: single self-contained HTML file with on-device storage; kg default
 - Supersets (pair with next, no rest between), set types W/D (warm-up/drop), RPE per set feeding overload logic (easy → double jump, max effort → hold)
 - Weekly muscle map (front/back) on home + progress
 
+## Iteration 3 (2026-12-13)
+- Library 107 → 192 exercises (Bayesian curl, reverse-grip bench/row/pulldown/curls, horizontal machine bench, decline, traps, forearms, brachialis, adductors, more core)
+- New muscle groups (traps, forearms, brachialis, adductors) built into all splits; exercise cap per session 45:5 / 60:7 / 75:8 / 90:9; existing plans auto-rebuilt once (v2 migration)
+- Auto warm-up sets (W) on first exercise per primary muscle (40/60/80% for compounds, 50% for isolation)
+- New workout panel at the bottom of the screen: large rest timer, then log next set (weight/reps steppers + RPE), at end of exercise "Add set" / "Next exercise" (picks first set of next exercise); starts on set 1
+- Arm drawn with an outline so it's visible when it crosses the body
+- Custom exercises (create/delete), per-exercise notes, "Watch demo videos" (YouTube search link), training reminders as a repeating calendar file (.ics) + training-day banner
+
 ## Backlog
 - P1: PWA manifest + service worker for true install/offline from URL
 - P1: Supersets / drop sets, RPE logging, per-exercise notes
