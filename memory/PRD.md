@@ -37,6 +37,17 @@ User choices: single self-contained HTML file with on-device storage; kg default
 - Arm drawn with an outline so it's visible when it crosses the body
 - Custom exercises (create/delete), per-exercise notes, "Watch demo videos" (YouTube search link), training reminders as a repeating calendar file (.ics) + training-day banner
 
+## Iteration 4 (2026-12-15)
+- New header per user image: green rounded dumbbell mark, italic "LIFT LOG", tagline TRAIN · TRACK · PROGRESS; favicon + PWA icons regenerated
+- Lock-screen alerts (Settings toggle): notification when rest starts (with ready time) and when it ends (vibrate, stays until tapped); exact timer even off-screen; SW notificationclick focuses app
+- Body weight trend chart with 1M/3M/6M/1Y/All, now/change/average, delete entries
+- Samsung Health import from its "Download personal data" CSV export (weight + exercise sessions; choose session types). No live sync possible from a web app; Samsung exports no set data
+- Progress → History: month calendar (workout name / Skip / Rest labels), day panel, edit any workout (name, date, minutes, sets, add/remove exercises), log a past workout on a rest day
+- Home hero: ‹ › to move between plan days; plan page "Make next"; hero exercise cycles every 5s with fade
+- Plan edits persist (hint shown); workout changes are session-only (hint shown)
+- Diagram fixes: proper incline, decline, incline fly and leg press figures; tools now match equipment (dumbbells/kettlebell/cable/none)
+- Finished workouts store only completed sets
+
 ## Backlog
 - P1: PWA manifest + service worker for true install/offline from URL
 - P1: Supersets / drop sets, RPE logging, per-exercise notes
