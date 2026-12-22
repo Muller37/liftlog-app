@@ -75,6 +75,11 @@ User choices: single self-contained HTML file with on-device storage; kg default
 - Home: separate resume box removed — hero Start button becomes "Resume" when a workout is in progress
 - Home hero: exercise name caption under the animation removed
 
+## Iteration 9 (2026-12-22)
+- Monthly goals card on Home (workouts, training days, total lifted, new PRs, lift a weight for a chosen exercise) with progress rings, days left, achieved state; add/remove via sheet
+- Drag-down-to-close on all bottom sheets (grab line at top, sticky) and on the PR popup
+- Light theme fix for phones in system dark mode: color-scheme "only light" (meta + CSS) stops browser auto-darkening; dark/auto set color-scheme dark
+
 ## Backlog
 - P1: PWA manifest + service worker for true install/offline from URL
 - P1: Supersets / drop sets, RPE logging, per-exercise notes
