@@ -63,6 +63,13 @@ User choices: single self-contained HTML file with on-device storage; kg default
 - Plate loading hint ("Each side: 20 + 1.25") in the set panel for barbell lifts
 - Auto deload weeks (Off/4/6/8), start now / skip, home banner; deload sessions don't affect progression
 
+## Iteration 7 (2026-12-22)
+- Home header: library & settings buttons removed (library lives in Plan header, settings in tab bar)
+- Swipeable month calendar at bottom of Home (5 months back + next month); tap a day → workout summary sheet (stats, exercises, best sets, Details/Edit) or Rest/Upcoming day (log a past workout)
+- Muscle detail sheet: tap any muscle on the heat map or legend → weekly sets vs target, 6-week bar chart, recent e1RM progress per exercise, best exercises for your equipment
+- Achievements: 25 tiered badges (week streak, workouts, total volume, PRs) on Home + "See all" grid; toast on unlock
+- "Equipment busy? Quick alternatives" in workout exercise menu: same muscle slot, your equipment, different kit first; one-tap swap
+
 ## Backlog
 - P1: PWA manifest + service worker for true install/offline from URL
 - P1: Supersets / drop sets, RPE logging, per-exercise notes
