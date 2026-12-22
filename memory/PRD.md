@@ -70,6 +70,11 @@ User choices: single self-contained HTML file with on-device storage; kg default
 - Achievements: 25 tiered badges (week streak, workouts, total volume, PRs) on Home + "See all" grid; toast on unlock
 - "Equipment busy? Quick alternatives" in workout exercise menu: same muscle slot, your equipment, different kit first; one-tap swap
 
+## Iteration 8 (2026-12-22)
+- Yearly recap screen (Progress → Overview, plus home banner in Dec/Jan): total lifted, workouts, hours, training days, sets, PRs, badges, workouts-per-month chart with best month, most trained muscle, favourite exercises, top lifts; year switcher; shareable recap image
+- Home: separate resume box removed — hero Start button becomes "Resume" when a workout is in progress
+- Home hero: exercise name caption under the animation removed
+
 ## Backlog
 - P1: PWA manifest + service worker for true install/offline from URL
 - P1: Supersets / drop sets, RPE logging, per-exercise notes
