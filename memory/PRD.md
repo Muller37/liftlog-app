@@ -56,6 +56,13 @@ User choices: single self-contained HTML file with on-device storage; kg default
 - New anatomical heat map (front/back, colour per muscle like reference image) + Recovery mode (Fatigued / Recovering / Ready with hours)
 - PR board screen, Save workout as plan day (in workout + summary), Body measurements (7 types, trend chart)
 
+## Iteration 6 (2026-12-22)
+- Heat map redrawn: realistic grey anatomical silhouette (front/back) with shaded, glossy colour-coded muscles (closer to user reference)
+- Weekly volume targets per muscle (10–20 sets, 8–14 for beginners) with progress bars + minimum marker
+- PR share card (1080×1350 PNG via share sheet or download) from PR popup
+- Plate loading hint ("Each side: 20 + 1.25") in the set panel for barbell lifts
+- Auto deload weeks (Off/4/6/8), start now / skip, home banner; deload sessions don't affect progression
+
 ## Backlog
 - P1: PWA manifest + service worker for true install/offline from URL
 - P1: Supersets / drop sets, RPE logging, per-exercise notes
